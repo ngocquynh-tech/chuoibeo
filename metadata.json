@@ -1,0 +1,6 @@
+{
+  "name": "Hôm Nay Ăn Gì?",
+  "description": "Gợi ý quán ăn tụ tập bạn bè từ danh sách tự chọn, tích hợp bộ lọc giá, địa điểm, hình ảnh và vòng quay ngẫu nhiên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
