@@ -421,7 +421,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#fff0f6] via-[#faf9f6] to-[#e6f4ff] text-slate-800 font-sans selection:bg-pink-100 selection:text-pink-900 pb-20 relative overflow-x-hidden">
+    <div className="min-h-screen text-slate-800 font-sans pb-20 relative overflow-x-hidden">
       
       {/* Toast Alert */}
       <AnimatePresence>
@@ -439,36 +439,37 @@ export default function App() {
         )}
       </AnimatePresence>
 
-      {/* BACKGROUND GRAPHIC ACCENTS */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-pink-200/20 rounded-full blur-3xl -z-10 pointer-events-none" />
-      <div className="absolute top-2/3 left-0 w-80 h-80 bg-sky-200/20 rounded-full blur-3xl -z-10 pointer-events-none" />
-
-      {/* FLOATING REAL CAT STICKERS IN THE BACKGROUND */}
-      <div className="absolute top-[15%] left-[-50px] sm:left-[2%] rotate-[-12deg] z-0 opacity-20 hover:opacity-95 hover:rotate-[-5deg] hover:scale-105 transition-all duration-500 pointer-events-auto hidden md:block select-none bg-white p-3 pb-6 rounded-2xl shadow-xl border border-pink-100 max-w-[160px]">
-        <img src={catYarn} alt="Chuối béo nghịch len" className="w-32 h-32 object-cover rounded-xl" />
-        <p className="font-bold text-center text-[10px] text-pink-500 mt-2 font-mono">Chuối béo 🐾</p>
+      {/* FLOATING REAL CAT STICKERS SCATTERED IN THE BACKGROUND */}
+      <div className="absolute top-[12%] left-[-40px] sm:left-[1%] rotate-[-12deg] z-0 opacity-85 hover:opacity-100 hover:rotate-[-4deg] transition-all duration-300 pointer-events-auto hidden md:block select-none bg-white p-2.5 pb-5 rounded-2xl shadow-xl border-4 border-white max-w-[130px] hover-wobble">
+        <img src={catYarn} alt="Chuối béo nghịch len" className="w-24 h-24 object-cover rounded-xl" />
+        <p className="font-bold text-center text-[9px] text-pink-500 mt-1.5 font-mono">Chuối béo 🐾</p>
       </div>
-      <div className="absolute top-[45%] right-[-50px] sm:right-[3%] rotate-[15deg] z-0 opacity-20 hover:opacity-95 hover:rotate-[5deg] hover:scale-105 transition-all duration-500 pointer-events-auto hidden lg:block select-none bg-white p-3 pb-6 rounded-2xl shadow-xl border border-sky-100 max-w-[160px]">
-        <img src={catFolder} alt="Chuối béo ngồi học" className="w-32 h-32 object-cover rounded-xl" />
-        <p className="font-bold text-center text-[10px] text-sky-500 mt-2 font-mono">Đang check code 💻</p>
+      <div className="absolute top-[32%] right-[-40px] sm:right-[1%] rotate-[15deg] z-0 opacity-85 hover:opacity-100 hover:rotate-[4deg] transition-all duration-300 pointer-events-auto hidden lg:block select-none bg-white p-2.5 pb-5 rounded-2xl shadow-xl border-4 border-white max-w-[130px] hover-wobble">
+        <img src={catFolder} alt="Chuối béo ngồi học" className="w-24 h-24 object-cover rounded-xl" />
+        <p className="font-bold text-center text-[9px] text-sky-500 mt-1.5 font-mono">Check code 💻</p>
       </div>
-      <div className="absolute top-[80%] left-[-50px] sm:left-[3%] rotate-[-8deg] z-0 opacity-20 hover:opacity-95 hover:rotate-[2deg] hover:scale-105 transition-all duration-500 pointer-events-auto hidden lg:block select-none bg-white p-3 pb-6 rounded-2xl shadow-xl border border-pink-100 max-w-[160px]">
-        <img src={catBag} alt="Chuối béo nằm lười" className="w-32 h-32 object-cover rounded-xl" />
-        <p className="font-bold text-center text-[10px] text-pink-500 mt-2 font-mono">Nằm lười 😴</p>
+      <div className="absolute top-[58%] left-[-45px] sm:left-[1.5%] rotate-[-8deg] z-0 opacity-85 hover:opacity-100 hover:rotate-[2deg] transition-all duration-300 pointer-events-auto hidden lg:block select-none bg-white p-2.5 pb-5 rounded-2xl shadow-xl border-4 border-white max-w-[130px] hover-wobble">
+        <img src={catBag} alt="Chuối béo nằm lười" className="w-24 h-24 object-cover rounded-xl" />
+        <p className="font-bold text-center text-[9px] text-pink-500 mt-1.5 font-mono">Nằm lười 😴</p>
+      </div>
+      <div className="absolute top-[78%] right-[-40px] sm:right-[2%] rotate-[-15deg] z-0 opacity-85 hover:opacity-100 hover:rotate-[-5deg] transition-all duration-300 pointer-events-auto hidden md:block select-none bg-white p-2.5 pb-5 rounded-2xl shadow-xl border-4 border-white max-w-[130px] hover-wobble">
+        <img src={catWatermelon} alt="Chuối béo dưa hấu" className="w-24 h-24 object-cover rounded-xl" />
+        <p className="font-bold text-center text-[9px] text-sky-500 mt-1.5 font-mono">Watermelon 🍉</p>
       </div>
 
       {/* MAIN CONTAINER */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-8 relative z-10">
         
         {/* APP BRAND HEADER */}
-        <header className="flex flex-col md:flex-row md:items-center md:justify-between py-6 border-b border-pink-100/50 mb-10 gap-6">
+        <header className="flex flex-col md:flex-row md:items-center md:justify-between py-6 border-b border-pink-100/50 mb-10 gap-6 relative">
           <div className="flex items-start gap-4">
-            <span className="p-0.5 bg-gradient-to-r from-pink-400 to-sky-400 rounded-2xl shadow-lg inline-flex items-center justify-center animate-pulse shrink-0">
+            <span className="p-0.5 bg-gradient-to-r from-pink-400 to-sky-400 rounded-2xl shadow-lg inline-flex items-center justify-center animate-pulse shrink-0 relative hover-wobble">
               <img 
                 src={catWatermelon} 
                 alt="Chuối béo dưa hấu" 
                 className="w-14 h-14 object-cover rounded-[14px] border-2 border-white"
               />
+              <span className="absolute -top-2 -right-2 bg-pink-500 text-white rounded-full text-[9px] font-bold px-1 py-0.5 shadow-md">Cute!</span>
             </span>
             <div>
               <div className="flex flex-wrap items-center gap-3">
@@ -490,12 +491,12 @@ export default function App() {
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3 relative">
             {/* Decider feature button */}
             <button
               onClick={handleOpenWheel}
               id="spin-decision-btn"
-              className="flex items-center gap-2 px-5 py-3.5 bg-gradient-to-r from-pink-400 to-sky-400 text-white rounded-2xl shadow-md hover:from-pink-500 hover:to-sky-500 transition-all font-semibold hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-pink-400/50 active:scale-95 cursor-pointer"
+              className="flex items-center gap-2 px-5 py-3.5 bg-gradient-to-r from-pink-400 to-sky-400 text-white rounded-2xl shadow-md hover:from-pink-500 hover:to-sky-500 transition-all font-semibold hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-pink-400/50 active:scale-95 cursor-pointer relative z-10"
             >
               <Sparkles className="w-5 h-5 animate-pulse" />
               <span>Vòng Quay Ngẫu Nhiên 🎡</span>
@@ -505,7 +506,7 @@ export default function App() {
             <button
               onClick={handleOpenAddForm}
               id="add-restaurant-btn"
-              className="flex items-center gap-2 px-5 py-3.5 bg-slate-950 text-white rounded-2xl hover:bg-slate-800 transition-all font-semibold shadow-md active:scale-95 cursor-pointer"
+              className="flex items-center gap-2 px-5 py-3.5 bg-slate-955 bg-slate-900 text-white rounded-2xl hover:bg-slate-800 transition-all font-semibold shadow-md active:scale-95 cursor-pointer"
             >
               <Plus className="w-5 h-5" />
               <span>Thêm Quán Mới</span>
@@ -520,13 +521,24 @@ export default function App() {
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: 'auto' }}
               exit={{ opacity: 0, height: 0 }}
-              className="overflow-hidden mb-8"
+              className="overflow-hidden mb-12 relative"
               id="meetup-shortlist-panel"
             >
-              <div className="bg-gradient-to-r from-pink-500/10 to-sky-500/10 border-2 border-pink-200/50 rounded-3xl p-6 relative">
+              {/* Scrapbook Notebook Style Container */}
+              <div className="paper-grid rounded-3xl p-6 relative shadow-md">
+                
+                {/* Washi tapes holding the notebook page */}
+                <div className="absolute top-[-10px] left-[10%] w-24 h-5 washi-tape-pink rotate-[-3deg] z-20 border-b border-pink-200/20" />
+                <div className="absolute top-[-10px] right-[10%] w-24 h-5 washi-tape-blue rotate-[4deg] z-20 border-b border-sky-200/20" />
+                
+                {/* Cute corner cat sticker */}
+                <div className="absolute bottom-[-15px] right-[5%] z-25 max-w-[65px] rotate-[-5deg] hover-wobble pointer-events-auto">
+                  <img src={catWatermelon} alt="Sticker" className="w-12 h-12 object-cover rounded-full border-4 border-white shadow-md" />
+                </div>
+
                 <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
                   <div>
-                    <div className="flex items-center gap-2 text-pink-850 font-bold mb-1">
+                    <div className="flex items-center gap-2 text-pink-800 font-bold mb-1">
                       <Calendar className="w-5 h-5 text-pink-500" />
                       <h3 className="text-lg">Danh Sách Hẹn Hò Ăn Uống Hôm Nay ({shortlist.length})</h3>
                     </div>
@@ -535,10 +547,10 @@ export default function App() {
                     </p>
                   </div>
                   
-                  <div className="flex items-center gap-3 w-full lg:w-auto shrink-0 justify-end">
+                  <div className="flex items-center gap-3 w-full lg:w-auto shrink-0 justify-end relative z-10">
                     <button
                       onClick={handleClearShortlist}
-                      className="px-4 py-2 text-xs font-semibold text-slate-500 hover:text-red-600 transition-colors bg-white rounded-xl border border-pink-100"
+                      className="px-4 py-2 text-xs font-bold text-slate-500 hover:text-red-600 transition-colors bg-white rounded-xl border border-pink-100 shadow-sm cursor-pointer"
                     >
                       Xoá hết ({shortlist.length})
                     </button>
@@ -554,13 +566,13 @@ export default function App() {
                   </div>
                 </div>
 
-                <div className="flex flex-wrap gap-3 mt-4">
+                <div className="flex flex-wrap gap-3 mt-5 relative z-10">
                   {restaurants.filter(r => shortlist.includes(r.id)).map(r => {
                     return (
                       <motion.div
                         key={r.id}
                         layout
-                        className="bg-white border border-pink-100 rounded-2xl p-3 flex items-center gap-3 shadow-sm hover:border-pink-200 transition-all"
+                        className="bg-white border border-pink-100 rounded-2xl p-2.5 flex items-center gap-3 shadow-sm hover:border-pink-200 transition-all"
                       >
                         <img 
                           src={r.image} 
@@ -573,7 +585,7 @@ export default function App() {
                           <div className="flex items-center gap-2 text-[10px] text-slate-500">
                             <span className="flex items-center gap-0.5"><MapPin className="w-2.5 h-2.5" /> {r.address.split(',')[0]}</span>
                             <span>•</span>
-                            <span className="text-pink-500 font-medium">{r.priceRange}</span>
+                            <span className="text-pink-500 font-bold">{r.priceRange}</span>
                           </div>
                         </div>
                         <button
@@ -593,20 +605,29 @@ export default function App() {
         </AnimatePresence>
 
         {/* EXPLORE & FILTER CONTROLS */}
-        <section className="bg-white rounded-3xl shadow-sm border border-pink-50/50 p-6 mb-8" id="filtering-section">
-          <div className="flex flex-col gap-6">
+        <section className="paper-grid rounded-3xl shadow-sm p-6 mb-12 relative" id="filtering-section">
+          
+          {/* Washi tapes holding filters page */}
+          <div className="absolute top-[-10px] left-[40%] w-28 h-5 washi-tape-blue rotate-[2deg] z-20 opacity-90" />
+          
+          {/* Cute Cat sticker overlapping filter edge */}
+          <div className="absolute top-[-20px] left-[2%] z-20 max-w-[60px] rotate-[-8deg] hover-wobble pointer-events-auto">
+            <img src={catYarn} alt="Sticker" className="w-10 h-10 object-cover rounded-full border-4 border-white shadow-md" />
+          </div>
+
+          <div className="flex flex-col gap-6 relative z-10">
             
             {/* SEARCH AND TOGGLE */}
             <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
               <div className="relative md:col-span-8">
-                <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5" />
+                <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-450 text-slate-400 w-5 h-5" />
                 <input
                   type="text"
                   placeholder="Tìm tên quán, món ăn đề xuất, địa chỉ hoặc từ khoá (sủi cảo, nướng, bia, lẩu...)"
                   value={filters.searchQuery}
                   onChange={(e) => setFilters({ ...filters, searchQuery: e.target.value })}
                   id="restaurant-search-input"
-                  className="w-full pl-12 pr-4 py-3.5 bg-slate-50 border-0 rounded-2xl focus:ring-2 focus:ring-pink-300 focus:bg-white transition-all text-sm outline-none placeholder:text-slate-400"
+                  className="w-full pl-12 pr-4 py-3.5 bg-white border border-pink-100 rounded-2xl focus:ring-2 focus:ring-pink-300 focus:border-pink-300 transition-all text-sm outline-none placeholder:text-slate-400"
                 />
                 {filters.searchQuery && (
                   <button
@@ -622,10 +643,10 @@ export default function App() {
               <button
                 onClick={() => setFilters({ ...filters, isFavoriteOnly: !filters.isFavoriteOnly })}
                 id="favorites-toggle-btn"
-                className={`py-3 px-4 rounded-2xl text-sm font-semibold flex items-center justify-center gap-2 transition-all md:col-span-4 cursor-pointer ${
+                className={`py-3 px-4 rounded-2xl text-sm font-bold flex items-center justify-center gap-2 transition-all md:col-span-4 cursor-pointer border shadow-sm ${
                   filters.isFavoriteOnly 
-                    ? 'bg-pink-50 text-pink-650 border border-pink-200' 
-                    : 'bg-slate-50 text-slate-600 border border-transparent hover:bg-slate-100'
+                    ? 'bg-pink-100 text-pink-700 border-pink-200' 
+                    : 'bg-white text-slate-600 border-pink-50 hover:bg-slate-50'
                 }`}
               >
                 <Heart className={`w-4 h-4 ${filters.isFavoriteOnly ? 'fill-pink-500 text-pink-500' : ''}`} />
@@ -640,10 +661,10 @@ export default function App() {
                 <button
                   onClick={() => setFilters({ ...filters, category: 'All' })}
                   id="filter-cat-all"
-                  className={`px-4 py-2.5 rounded-2xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
+                  className={`px-4 py-2.5 rounded-2xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer border shadow-sm ${
                     filters.category === 'All'
-                      ? 'bg-slate-900 text-white shadow-md'
-                      : 'bg-slate-50 text-slate-600 hover:bg-slate-100'
+                      ? 'bg-slate-900 text-white border-transparent'
+                      : 'bg-white text-slate-600 border-pink-50 hover:bg-slate-50'
                   }`}
                 >
                   <Layers className="w-3.5 h-3.5" />
@@ -661,10 +682,10 @@ export default function App() {
                       key={cat}
                       id={`filter-cat-${cat}`}
                       onClick={() => setFilters({ ...filters, category: cat })}
-                      className={`px-4 py-2.5 rounded-2xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
+                      className={`px-4 py-2.5 rounded-2xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer border shadow-sm ${
                         isActive
-                          ? `${styles.bg} border-2 border-current shadow-sm font-extrabold`
-                          : 'bg-slate-50 text-slate-600 hover:bg-slate-100'
+                          ? `${styles.bg} border-2 border-current font-extrabold`
+                          : 'bg-white text-slate-600 border-pink-50 hover:bg-slate-50'
                       }`}
                     >
                       <CatIcon className="w-3.5 h-3.5" />
@@ -676,14 +697,14 @@ export default function App() {
             </div>
 
             {/* PRICE CLASSIFICATION */}
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-pink-50/50 pt-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-pink-100/30 pt-4">
               <div className="flex items-center gap-2">
                 <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Mức giá:</span>
                 <div className="flex gap-1.5">
                   <button
                     onClick={() => setFilters({ ...filters, priceLevel: 'All' })}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${
-                      filters.priceLevel === 'All' ? 'bg-pink-105 bg-pink-100 text-pink-700 font-extrabold' : 'bg-slate-50 text-slate-600 hover:bg-slate-100'
+                    className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer border shadow-sm ${
+                      filters.priceLevel === 'All' ? 'bg-pink-100 text-pink-700 border-pink-200 font-extrabold' : 'bg-white text-slate-600 border-pink-50 hover:bg-slate-50'
                     }`}
                   >
                     Tất cả
@@ -692,10 +713,10 @@ export default function App() {
                     <button
                       key={lvl}
                       onClick={() => setFilters({ ...filters, priceLevel: lvl })}
-                      className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                      className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer border shadow-sm ${
                         filters.priceLevel === lvl 
-                          ? 'bg-pink-400 text-white font-extrabold shadow-sm' 
-                          : 'bg-slate-50 text-slate-600 hover:bg-slate-100'
+                          ? 'bg-pink-400 text-white border-transparent font-extrabold' 
+                          : 'bg-white text-slate-600 border-pink-50 hover:bg-slate-50'
                       }`}
                       title={getPriceLabel(lvl)}
                     >
@@ -706,7 +727,7 @@ export default function App() {
               </div>
 
               {/* Quick Summary counter info */}
-              <div className="text-xs text-slate-500">
+              <div className="text-xs text-slate-505 text-slate-500 font-medium">
                 Tìm thấy <span className="font-bold text-pink-500 text-sm">{filteredRestaurants.length}</span> / {restaurants.length} quán phù hợp
               </div>
             </div>
@@ -714,9 +735,10 @@ export default function App() {
           </div>
         </section>
 
-        {/* MAIN CARDS GRID */}
+        {/* MAIN CARDS GRID - REDESIGNED AS POLAROID SHOT PHOTO PRINTS */}
         {filteredRestaurants.length === 0 ? (
-          <div className="bg-white rounded-3xl border border-pink-50 p-16 text-center shadow-sm max-w-lg mx-auto my-12">
+          <div className="bg-white rounded-3xl border border-pink-50 p-16 text-center shadow-sm max-w-lg mx-auto my-12 relative">
+            <div className="absolute top-[-10px] left-[40%] w-24 h-4 washi-tape-pink rotate-[-3deg]" />
             <div className="w-16 h-16 bg-slate-50 rounded-full flex items-center justify-center mx-auto mb-4 text-slate-400">
               <HeartOff className="w-8 h-8" />
             </div>
@@ -735,11 +757,13 @@ export default function App() {
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="restaurants-grid">
-            {filteredRestaurants.map(r => {
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" id="restaurants-grid">
+            {filteredRestaurants.map((r, idx) => {
               const styles = getCategoryStyles(r.category);
               const CatIcon = styles.icon;
               const isIncludedInShortlist = shortlist.includes(r.id);
+              // Slight random rotations for realistic hand-pasted polaroid look
+              const rotationClass = idx % 3 === 0 ? 'hover:rotate-1 rotate-[-1deg]' : idx % 3 === 1 ? 'hover:rotate-[-1deg] rotate-[1deg]' : 'hover:rotate-2 rotate-[0.5deg]';
 
               return (
                 <motion.div
@@ -749,24 +773,27 @@ export default function App() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
                   id={`restaurant-card-${r.id}`}
-                  className="group bg-white rounded-3xl overflow-hidden border border-pink-100/30 shadow-sm hover:shadow-xl hover:border-pink-200/50 transition-all duration-300 flex flex-col cursor-pointer"
+                  className={`group polaroid-frame p-4 pb-6 rounded-sm transition-all duration-300 flex flex-col cursor-pointer hover:shadow-2xl hover:scale-[1.01] relative ${rotationClass}`}
                   onClick={() => setSelectedRestaurant(r)}
                 >
                   
-                  {/* CARD IMAGE HEADER */}
-                  <div className="relative h-48 overflow-hidden bg-slate-100">
+                  {/* Washi tape chéo dán chóp ảnh */}
+                  <div className={`absolute -top-3.5 left-1/2 -translate-x-1/2 w-20 h-5 z-20 opacity-85 ${idx % 2 === 0 ? 'washi-tape-pink rotate-[-2deg]' : 'washi-tape-blue rotate-[2deg]'}`} />
+
+                  {/* POLAROID IMAGE HEADER */}
+                  <div className="relative h-48 overflow-hidden bg-slate-50 border border-slate-200/60 rounded-sm">
                     <img
                       src={r.image}
                       alt={r.name}
                       referrerPolicy="no-referrer"
-                      className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500 ease-out"
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-all duration-500 ease-out"
                     />
                     
                     {/* Dark gradient overlap */}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/10" />
 
                     {/* Category pill Top-Left */}
-                    <div className="absolute top-4 left-4">
+                    <div className="absolute top-3 left-3">
                       <span className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold text-white shadow-md ${styles.badge}`}>
                         <CatIcon className="w-3 h-3" />
                         {r.category}
@@ -774,8 +801,8 @@ export default function App() {
                     </div>
 
                     {/* Price level Bottom-Left */}
-                    <div className="absolute bottom-4 left-4">
-                      <span className="inline-flex items-center px-2 py-1 rounded-lg text-[11px] font-bold bg-black/50 text-pink-200 backdrop-blur-subtle">
+                    <div className="absolute bottom-3 left-3">
+                      <span className="inline-flex items-center px-2 py-0.5 rounded-lg text-[10px] font-bold bg-black/60 text-pink-200 backdrop-blur-subtle">
                         <Coins className="w-3 h-3 mr-1" />
                         {r.priceRange} ({getPriceIcons(r.priceLevel)})
                       </span>
@@ -785,69 +812,69 @@ export default function App() {
                     <button
                       onClick={(e) => handleToggleFavorite(r.id, e)}
                       id={`favorite-btn-${r.id}`}
-                      className="absolute top-4 right-4 p-2.5 rounded-full bg-white/95 text-slate-500 hover:text-pink-650 hover:scale-110 active:scale-95 transition-all shadow-md cursor-pointer"
+                      className="absolute top-3 right-3 p-2 rounded-full bg-white/95 text-slate-500 hover:text-pink-650 hover:scale-110 active:scale-95 transition-all shadow-md cursor-pointer z-10"
                       title={r.isFavorite ? "Gỡ khỏi Yêu thích" : "Yêu thích"}
                     >
-                      <Heart className={`w-4 h-4 ${r.isFavorite ? 'fill-pink-500 text-pink-500' : ''}`} />
+                      <Heart className={`w-3.5 h-3.5 ${r.isFavorite ? 'fill-pink-500 text-pink-500' : ''}`} />
                     </button>
                     
                     {/* Planner Shortlist Toggle Bottom-Right */}
                     <button
                       onClick={(e) => handleToggleShortlist(r.id, e)}
                       id={`shortlist-btn-${r.id}`}
-                      className={`absolute bottom-4 right-4 p-2.5 rounded-xl text-xs font-bold transition-all shadow-md active:scale-95 flex items-center gap-1 cursor-pointer ${
+                      className={`absolute bottom-3 right-3 p-2 rounded-xl text-[10px] font-bold transition-all shadow-md active:scale-95 flex items-center gap-1 cursor-pointer z-10 ${
                         isIncludedInShortlist
                           ? 'bg-pink-400 text-white'
                           : 'bg-white/95 text-pink-600 hover:bg-pink-50'
                       }`}
                       title={isIncludedInShortlist ? "Đã ghim đề xuất" : "Ghim rủ bạn bè"}
                     >
-                      <Calendar className="w-4 h-4" />
+                      <Calendar className="w-3.5 h-3.5" />
                       <span>{isIncludedInShortlist ? "Đã Chọn" : "Rủ Ăn"}</span>
                     </button>
                   </div>
 
-                  {/* CARD BODY CONTENT */}
-                  <div className="p-5 flex-1 flex flex-col justify-between">
+                  {/* POLAROID BODY WRITTEN TEXT CAPTION */}
+                  <div className="pt-4 flex-1 flex flex-col justify-between">
                     <div>
                       <div className="flex items-start justify-between mb-2">
-                        <h3 className="font-extrabold text-lg text-slate-900 group-hover:text-pink-500 transition-colors line-clamp-1">
+                        <h3 className="font-extrabold text-base text-slate-900 group-hover:text-pink-500 transition-colors line-clamp-1 font-sans">
                           {r.name}
                         </h3>
                       </div>
 
-                      <p className="text-sm text-slate-500 line-clamp-2 mb-4">
+                      <p className="text-xs text-slate-500 line-clamp-2 mb-3.5 leading-relaxed">
                         {r.description}
                       </p>
 
                       {/* Recommended Dish Section */}
                       {r.recommendedDishes && (
-                        <div className="bg-pink-50/50 rounded-xl p-3 mb-4 border border-pink-100/40">
-                          <span className="text-[10px] font-bold text-pink-700 uppercase tracking-wider block mb-0.5">Món tâm đắc nhất:</span>
-                          <span className="text-xs text-pink-950 font-medium line-clamp-1">⭐ {r.recommendedDishes}</span>
+                        <div className="bg-pink-50/40 rounded-xl p-2.5 mb-3 border border-pink-100/30">
+                          <span className="text-[9px] font-bold text-pink-700 uppercase tracking-wider block mb-0.5">Món tâm đắc nhất:</span>
+                          <span className="text-xs text-pink-950 font-bold line-clamp-1">⭐ {r.recommendedDishes}</span>
                         </div>
                       )}
                     </div>
 
                     <div>
                       {/* Address bar */}
-                      <div className="flex items-center gap-2 text-xs text-slate-500 mb-4 bg-slate-50 p-2 rounded-xl border border-slate-100">
-                        <MapPin className="text-sky-400 w-3.5 h-3.5 shrink-0" />
+                      <div className="flex items-center gap-2 text-[11px] text-slate-500 mb-3 bg-slate-50 p-2 rounded-xl border border-slate-100">
+                        <MapPin className="text-sky-400 w-3 h-3 shrink-0" />
                         <span className="truncate" title={r.address}>{r.address}</span>
                       </div>
 
                       {/* Display Tags */}
-                      <div className="flex flex-wrap gap-1.5 pt-3 border-t border-slate-100">
+                      <div className="flex flex-wrap gap-1 pt-2 border-t border-slate-100">
                         {r.tags.slice(0, 3).map((tag, idx) => (
                           <span
                             key={idx}
-                            className="inline-flex px-2 py-0.5 rounded-md text-[10px] font-semibold bg-slate-100 text-slate-605 text-slate-500"
+                            className="inline-flex px-1.5 py-0.5 rounded-md text-[9px] font-bold bg-slate-100 text-slate-500"
                           >
                             #{tag}
                           </span>
                         ))}
                         {r.tags.length > 3 && (
-                          <span className="inline-flex px-1.5 py-0.5 rounded-md text-[10px] font-semibold bg-slate-550 bg-slate-50 text-slate-400">
+                          <span className="inline-flex px-1.5 py-0.5 rounded-md text-[9px] font-bold bg-slate-50 text-slate-400">
                             +{r.tags.length - 3}
                           </span>
                         )}
@@ -856,12 +883,12 @@ export default function App() {
 
                   </div>
 
-                  {/* HOVER BOTTOM DRAWER ACTION FOOTER */}
-                  <div className="px-5 py-3 border-t border-slate-100 bg-slate-50 flex items-center justify-between text-xs text-slate-400">
-                    <span className="flex items-center gap-1 group-hover:text-pink-500 transition-colors">
-                      Xem chi tiết & Bản đồ <ChevronRight className="w-3.5 h-3.5" />
+                  {/* ACTION FOOTER */}
+                  <div className="pt-3 mt-4 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-400">
+                    <span className="flex items-center gap-0.5 group-hover:text-pink-500 transition-colors font-bold">
+                      Xem & Bản đồ <ChevronRight className="w-3 h-3" />
                     </span>
-                    <div className="flex items-center gap-1">
+                    <div className="flex items-center gap-1.5">
                       <button
                         onClick={(e) => handleOpenEditForm(r, e)}
                         className="p-1 hover:text-pink-500 transition-colors cursor-pointer"
@@ -926,14 +953,22 @@ export default function App() {
                 initial={{ opacity: 0, scale: 0.95, y: 20 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95, y: 20 }}
-                className="relative transform overflow-hidden rounded-3xl bg-white p-6 shadow-2xl transition-all max-w-md w-full border border-slate-100 z-10"
+                className="relative transform overflow-hidden rounded-3xl p-6 shadow-2xl transition-all max-w-md w-full paper-grid z-10"
               >
                 
+                {/* Washi tapes holding the modal page */}
+                <div className="absolute top-[-10px] left-[35%] w-28 h-5 washi-tape-pink rotate-[-2deg] z-20" />
+                
+                {/* Sticker overlapping wheel modal */}
+                <div className="absolute top-[-15px] left-3 z-20 max-w-[55px] rotate-[10deg] hover-wobble">
+                  <img src={catWatermelon} alt="Sticker" className="w-10 h-10 object-cover rounded-full border-4 border-white shadow-md" />
+                </div>
+
                 {/* Header title */}
-                <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+                <div className="flex items-center justify-between mb-4 pb-3 border-b border-pink-100/30 relative z-10">
                   <div className="flex items-center gap-2">
                     <span className="p-1.5 bg-pink-100 text-pink-700 rounded-lg">
-                      <RotateCw className="w-4 h-4 text-pink-650 text-pink-600 animate-spin" />
+                      <RotateCw className="w-4 h-4 text-pink-655 text-pink-600 animate-spin" />
                     </span>
                     <h3 className="font-extrabold text-slate-900 text-base">Vòng Quay Ăn Gì Hôm Nay?</h3>
                   </div>
@@ -946,14 +981,14 @@ export default function App() {
                   </button>
                 </div>
 
-                <div className="text-center py-4 bg-slate-50 rounded-2xl mb-6">
+                <div className="text-center py-4 bg-white/70 border border-pink-100/30 rounded-2xl mb-6 relative z-10">
                   <p className="text-xs text-slate-500 font-medium px-4">
                     Chọn ngẫu nhiên từ danh sách <strong className="text-pink-500">{filteredRestaurants.length} quán</strong> đang lọc bên dưới!
                   </p>
                 </div>
 
                 {/* THE ROTATING INTERACTIVE WHEEL */}
-                <div className="relative flex flex-col items-center justify-center py-8">
+                <div className="relative flex flex-col items-center justify-center py-8 z-10">
                   
                   {/* Outer glowing frame */}
                   <div className="relative w-64 h-64 rounded-full border-8 border-slate-900 shadow-xl bg-slate-800 flex items-center justify-center overflow-hidden">
@@ -1030,17 +1065,17 @@ export default function App() {
                       initial={{ opacity: 0, scale: 0.9, y: 10 }}
                       animate={{ opacity: 1, scale: 1, y: 0 }}
                       exit={{ opacity: 0, scale: 0.9, y: 10 }}
-                      className="bg-pink-50/50 rounded-2xl p-4 border border-pink-150 text-center"
+                      className="bg-white/85 rounded-2xl p-4 border border-pink-100/50 text-center relative z-10"
                     >
-                      <span className="text-[10px] font-extrabold text-pink-705 text-pink-700 bg-pink-100 px-3 py-1 rounded-full uppercase tracking-widest block w-max mx-auto mb-2">
+                      <span className="text-[10px] font-extrabold text-pink-700 bg-pink-50 px-3 py-1 rounded-full uppercase tracking-widest block w-max mx-auto mb-2 border border-pink-100">
                         🎉 ĐÃ CHỌN ĐƯỢC QUÁN ĂN!
                       </span>
                       <h4 className="font-extrabold text-slate-900 text-lg mb-1">{wheelResult.name}</h4>
                       <p className="text-xs text-slate-500 mb-3 flex items-center justify-center gap-1">
-                        <MapPin className="w-3 h-3 text-sky-450 text-sky-400" /> {wheelResult.address}
+                        <MapPin className="w-3 h-3 text-sky-400" /> {wheelResult.address}
                       </p>
                       
-                      <div className="bg-white rounded-xl p-3 border border-pink-100 text-left mb-4">
+                      <div className="bg-white rounded-xl p-3 border border-pink-100/50 text-left mb-4">
                         <div className="text-xs text-slate-500 font-semibold mb-1">Món ngon làm nên thương hiệu:</div>
                         <div className="text-xs text-slate-900 font-bold">🌟 {wheelResult.recommendedDishes || 'Tất cả các món'}</div>
                         <div className="text-[11px] text-slate-400 mt-1">Khoảng giá: {wheelResult.priceRange}</div>
@@ -1052,7 +1087,7 @@ export default function App() {
                             navigator.clipboard.writeText(`Quán được chọn ngẫu nhiên: ${wheelResult.name} - ${wheelResult.address}`);
                             showToast('Đã copy tên và địa chỉ quán ăn ✨');
                           }}
-                          className="px-4 py-2 bg-white hover:bg-slate-550 hover:bg-slate-50 text-slate-700 border border-slate-200 rounded-xl text-xs font-semibold flex items-center gap-1.5 active:scale-95 transition-all cursor-pointer"
+                          className="px-4 py-2 bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 rounded-xl text-xs font-semibold flex items-center gap-1.5 active:scale-95 transition-all cursor-pointer"
                         >
                           <Copy className="w-3.5 h-3.5" />
                           Copy tên
@@ -1097,11 +1132,19 @@ export default function App() {
                 initial={{ opacity: 0, scale: 0.95, y: 20 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95, y: 20 }}
-                className="relative transform overflow-hidden rounded-3xl bg-white p-6 shadow-2xl border border-slate-100 max-w-lg w-full z-10"
+                className="relative transform overflow-hidden rounded-3xl p-6 shadow-2xl max-w-lg w-full paper-grid z-10"
               >
                 
+                {/* Washi tapes holding form page */}
+                <div className="absolute top-[-10px] left-[35%] w-28 h-5 washi-tape-blue rotate-[2deg] z-20" />
+                
+                {/* Sticker overlapping corner of the form */}
+                <div className="absolute top-[-18px] right-4 z-20 max-w-[55px] rotate-[-5deg] hover-wobble">
+                  <img src={catFolder} alt="Sticker" className="w-10 h-10 object-cover rounded-full border-4 border-white shadow-md" />
+                </div>
+
                 {/* Header */}
-                <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+                <div className="flex items-center justify-between mb-4 pb-3 border-b border-pink-100/35 relative z-10">
                   <h3 className="font-extrabold text-slate-900 text-lg">
                     {editingRestaurant ? `Sửa Quán "${editingRestaurant.name}"` : 'Thêm Quán Ngon Vào Sổ Tay 🐱'}
                   </h3>
@@ -1114,7 +1157,7 @@ export default function App() {
                 </div>
 
                 {/* Form Input */}
-                <form onSubmit={handleFormSubmit} className="space-y-4 max-h-[75vh] overflow-y-auto pr-2 pb-2">
+                <form onSubmit={handleFormSubmit} className="space-y-4 max-h-[70vh] overflow-y-auto pr-2 pb-2 relative z-10">
                   
                   <div>
                     <label className="block text-xs font-bold text-slate-500 uppercase mb-1">Tên quán ăn *</label>
@@ -1124,7 +1167,7 @@ export default function App() {
                       placeholder="e.g. Papa Lee's, Bún bò gánh, Phở Hùng..."
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full px-4 py-2.5 bg-slate-50 border border-transparent rounded-xl focus:border-pink-400 focus:bg-white text-sm outline-none transition-all"
+                      className="w-full px-4 py-2.5 bg-white border border-pink-100 rounded-xl focus:border-pink-400 focus:ring-2 focus:ring-pink-300 focus:bg-white text-sm outline-none transition-all"
                     />
                   </div>
 
@@ -1134,7 +1177,7 @@ export default function App() {
                       <select
                         value={formData.category}
                         onChange={(e) => setFormData({ ...formData, category: e.target.value as CategoryType })}
-                        className="w-full px-3 py-2.5 bg-slate-50 border border-transparent rounded-xl focus:border-pink-400 focus:bg-white text-sm outline-none transition-all cursor-pointer"
+                        className="w-full px-3 py-2.5 bg-white border border-pink-100 rounded-xl focus:border-pink-400 focus:ring-2 focus:ring-pink-300 focus:bg-white text-sm outline-none transition-all cursor-pointer"
                       >
                         <option value="Bình dân">Bình dân</option>
                         <option value="Hơi đắt đắt">Hơi đắt đắt</option>
@@ -1148,7 +1191,7 @@ export default function App() {
                       <select
                         value={formData.priceLevel}
                         onChange={(e) => setFormData({ ...formData, priceLevel: Number(e.target.value) as 1 | 2 | 3 | 4 })}
-                        className="w-full px-3 py-2.5 bg-slate-50 border border-transparent rounded-xl focus:border-pink-400 focus:bg-white text-sm outline-none transition-all cursor-pointer"
+                        className="w-full px-3 py-2.5 bg-white border border-pink-100 rounded-xl focus:border-pink-400 focus:ring-2 focus:ring-pink-300 focus:bg-white text-sm outline-none transition-all cursor-pointer"
                       >
                         <option value={1}>₫ (Rất bình dân / Sinh viên)</option>
                         <option value={2}>₫₫ (Vừa tầm trung bình)</option>
@@ -1166,7 +1209,7 @@ export default function App() {
                       placeholder="e.g. 15 Hẻm 12 CMT8, Quận 3"
                       value={formData.address}
                       onChange={(e) => setFormData({ ...formData, address: e.target.value })}
-                      className="w-full px-4 py-2.5 bg-slate-50 border border-transparent rounded-xl focus:border-pink-400 focus:bg-white text-sm outline-none transition-all"
+                      className="w-full px-4 py-2.5 bg-white border border-pink-100 rounded-xl focus:border-pink-400 focus:ring-2 focus:ring-pink-300 focus:bg-white text-sm outline-none transition-all"
                     />
                   </div>
 
@@ -1178,7 +1221,7 @@ export default function App() {
                         placeholder="e.g. 40.000đ - 100.000đ"
                         value={formData.priceRange}
                         onChange={(e) => setFormData({ ...formData, priceRange: e.target.value })}
-                        className="w-full px-4 py-2.5 bg-slate-50 border border-transparent rounded-xl focus:border-pink-400 focus:bg-white text-sm outline-none transition-all"
+                        className="w-full px-4 py-2.5 bg-white border border-pink-100 rounded-xl focus:border-pink-400 focus:ring-2 focus:ring-pink-300 focus:bg-white text-sm outline-none transition-all"
                       />
                     </div>
 
@@ -1189,7 +1232,7 @@ export default function App() {
                         placeholder="Dán link ảnh hoặc để trống tự sinh"
                         value={formData.image}
                         onChange={(e) => setFormData({ ...formData, image: e.target.value })}
-                        className="w-full px-4 py-2.5 bg-slate-50 border border-transparent rounded-xl focus:border-pink-400 focus:bg-white text-sm outline-none transition-all text-xs"
+                        className="w-full px-4 py-2.5 bg-white border border-pink-100 rounded-xl focus:border-pink-400 focus:ring-2 focus:ring-pink-300 focus:bg-white text-sm outline-none transition-all text-xs"
                       />
                     </div>
                   </div>
@@ -1201,7 +1244,7 @@ export default function App() {
                       placeholder="e.g. Há cảo tôm chiên, Mì trộn sa tế XO cay..."
                       value={formData.recommendedDishes}
                       onChange={(e) => setFormData({ ...formData, recommendedDishes: e.target.value })}
-                      className="w-full px-4 py-2.5 bg-slate-50 border border-transparent rounded-xl focus:border-pink-400 focus:bg-white text-sm outline-none transition-all"
+                      className="w-full px-4 py-2.5 bg-white border border-pink-100 rounded-xl focus:border-pink-400 focus:ring-2 focus:ring-pink-300 focus:bg-white text-sm outline-none transition-all"
                     />
                   </div>
 
@@ -1212,7 +1255,7 @@ export default function App() {
                       placeholder="Chia sẻ sơ bộ cảm nhận của bạn về không gian, món ăn, vị trí của quán..."
                       value={formData.description}
                       onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-                      className="w-full px-4 py-2.5 bg-slate-50 border border-transparent rounded-xl focus:border-pink-400 focus:bg-white text-sm outline-none resize-none transition-all"
+                      className="w-full px-4 py-2.5 bg-white border border-pink-100 rounded-xl focus:border-pink-400 focus:ring-2 focus:ring-pink-300 focus:bg-white text-sm outline-none resize-none transition-all"
                     />
                   </div>
 
@@ -1223,7 +1266,7 @@ export default function App() {
                       placeholder="e.g. Hàn Quốc, Nướng, Máy Lạnh, Nhậu, Phố Cổ"
                       value={formData.tagsString}
                       onChange={(e) => setFormData({ ...formData, tagsString: e.target.value })}
-                      className="w-full px-4 py-2.5 bg-slate-50 border border-transparent rounded-xl focus:border-pink-400 focus:bg-white text-sm outline-none transition-all"
+                      className="w-full px-4 py-2.5 bg-white border border-pink-100 rounded-xl focus:border-pink-400 focus:ring-2 focus:ring-pink-300 focus:bg-white text-sm outline-none transition-all"
                     />
                   </div>
 
@@ -1234,7 +1277,7 @@ export default function App() {
                       placeholder="Dành riêng ghi nhớ kỷ niệm của hội bạn..."
                       value={formData.notes}
                       onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-                      className="w-full px-4 py-2.5 bg-slate-50 border border-transparent rounded-xl focus:border-pink-400 focus:bg-white text-sm outline-none resize-none transition-all"
+                      className="w-full px-4 py-2.5 bg-white border border-pink-100 rounded-xl focus:border-pink-400 focus:ring-2 focus:ring-pink-300 focus:bg-white text-sm outline-none resize-none transition-all"
                     />
                   </div>
 
@@ -1242,7 +1285,7 @@ export default function App() {
                     <button
                       type="button"
                       onClick={() => setIsAddFormOpen(false)}
-                      className="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold rounded-xl transition-colors cursor-pointer"
+                      className="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold rounded-xl transition-colors cursor-pointer border border-pink-50"
                     >
                       Huỷ bỏ
                     </button>
@@ -1282,10 +1325,19 @@ export default function App() {
                 initial={{ opacity: 0, scale: 0.95, y: 20 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95, y: 20 }}
-                className="relative transform overflow-hidden rounded-3xl bg-white shadow-2xl border border-slate-100 max-w-xl w-full z-10"
+                className="relative transform overflow-hidden rounded-3xl p-5 shadow-2xl max-w-xl w-full paper-grid z-10"
               >
+                
+                {/* Washi tapes holding detail page */}
+                <div className="absolute top-[-10px] left-[35%] w-28 h-5 washi-tape-pink rotate-[-2deg] z-20" />
+                
+                {/* Sticker overlapping detail view */}
+                <div className="absolute bottom-[-10px] left-6 z-25 max-w-[60px] rotate-[15deg] hover-wobble">
+                  <img src={catBag} alt="Sticker" className="w-10 h-10 object-cover rounded-full border-4 border-white shadow-md" />
+                </div>
+
                 {/* Top Image Splash */}
-                <div className="relative h-60 w-full bg-slate-100">
+                <div className="relative h-60 w-full bg-slate-100 rounded-2xl overflow-hidden border border-pink-100/40 relative z-10">
                   <img
                     src={selectedRestaurant.image}
                     alt={selectedRestaurant.name}
@@ -1314,10 +1366,10 @@ export default function App() {
                 </div>
 
                 {/* Body Content Details */}
-                <div className="p-6 space-y-6">
+                <div className="p-4 space-y-5 relative z-10">
                   
                   {/* Quick Info Grid */}
-                  <div className="grid grid-cols-2 gap-4 border-b border-slate-100 pb-4 text-sm">
+                  <div className="grid grid-cols-2 gap-4 border-b border-pink-100/30 pb-4 text-sm">
                     <div>
                       <div className="text-xs text-slate-400 font-bold uppercase mb-0.5">Mức Giá Ăn</div>
                       <div className="font-extrabold text-pink-500 flex items-center gap-1">
@@ -1338,7 +1390,7 @@ export default function App() {
                   {/* Description */}
                   <div>
                     <h4 className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Mô tả quán ngon</h4>
-                    <p className="text-sm text-slate-605 text-slate-600 leading-relaxed bg-slate-50 p-3.5 rounded-2xl border border-slate-100">
+                    <p className="text-sm text-slate-600 leading-relaxed bg-white/80 p-3.5 rounded-2xl border border-pink-100/30">
                       {selectedRestaurant.description}
                     </p>
                   </div>
@@ -1347,7 +1399,7 @@ export default function App() {
                   {selectedRestaurant.recommendedDishes && (
                     <div className="bg-pink-50/50 rounded-2xl p-4 border border-pink-100/50">
                       <h4 className="text-xs font-extrabold text-pink-700 uppercase tracking-wider mb-1.5">🌟 Món đặc trưng nhất định phải ăn:</h4>
-                      <p className="text-sm text-pink-955 text-pink-950 font-bold">
+                      <p className="text-sm text-pink-950 font-bold">
                         {selectedRestaurant.recommendedDishes}
                       </p>
                     </div>
@@ -1356,7 +1408,7 @@ export default function App() {
                   {/* Maps & Address */}
                   <div>
                     <h4 className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Địa chỉ & Định vị liên hệ</h4>
-                    <div className="flex items-center gap-3 bg-slate-50 p-3.5 rounded-2xl border border-slate-100 flex-wrap sm:flex-nowrap">
+                    <div className="flex items-center gap-3 bg-white/80 p-3.5 rounded-2xl border border-pink-100/30 flex-wrap sm:flex-nowrap">
                       <div className="flex items-center gap-2 text-sm text-slate-700 font-medium truncate flex-1">
                         <MapPin className="text-sky-400 w-5 h-5 shrink-0" />
                         <span className="truncate">{selectedRestaurant.address}</span>
@@ -1369,7 +1421,7 @@ export default function App() {
                             showToast('Đã copy địa chỉ thành công 👌');
                           }}
                           title="Copy địa chỉ"
-                          className="p-2 bg-white hover:bg-slate-100 text-slate-655 text-slate-600 border border-slate-200 rounded-xl text-xs font-semibold active:scale-95 transition-all cursor-pointer"
+                          className="p-2 bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 rounded-xl text-xs font-semibold active:scale-95 transition-all cursor-pointer"
                         >
                           <Copy className="w-4 h-4" />
                         </button>
@@ -1390,7 +1442,7 @@ export default function App() {
                   {selectedRestaurant.notes && (
                     <div>
                       <h4 className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">📒 Kỷ niệm / Ghi chú bàn tròn tụi mình</h4>
-                      <p className="text-sm text-pink-950/85 italic bg-pink-50/30 p-3.5 rounded-2xl border border-pink-100/30">
+                      <p className="text-sm text-pink-950/85 italic bg-pink-50/20 p-3.5 rounded-2xl border border-pink-100/20">
                         "{selectedRestaurant.notes}"
                       </p>
                     </div>
@@ -1412,7 +1464,7 @@ export default function App() {
                   </div>
 
                   {/* Button bar actions */}
-                  <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
+                  <div className="pt-4 border-t border-pink-100/30 flex items-center justify-between">
                     <button
                       onClick={() => handleToggleShortlist(selectedRestaurant.id)}
                       className={`px-5 py-2.5 text-xs font-bold rounded-2xl active:scale-95 transition-all flex items-center gap-1.5 cursor-pointer ${
@@ -1431,7 +1483,7 @@ export default function App() {
                           setSelectedRestaurant(null);
                           handleOpenEditForm(selectedRestaurant, e);
                         }}
-                        className="p-2 text-slate-500 hover:text-pink-500 bg-slate-550 bg-slate-50 hover:bg-slate-100 rounded-xl transition-all cursor-pointer"
+                        className="p-2 text-slate-500 hover:text-pink-500 bg-white hover:bg-slate-50 border border-slate-200 rounded-xl transition-all cursor-pointer"
                         title="Chỉnh sửa thông tin"
                       >
                         <Edit3 className="w-5 h-5" />
@@ -1441,7 +1493,7 @@ export default function App() {
                           setSelectedRestaurant(null);
                           handleDeleteRestaurant(selectedRestaurant.id, e);
                         }}
-                        className="p-2 text-slate-500 hover:text-red-600 bg-slate-550 bg-slate-50 hover:bg-slate-100 rounded-xl transition-all cursor-pointer"
+                        className="p-2 text-slate-500 hover:text-red-600 bg-white hover:bg-slate-50 border border-slate-200 rounded-xl transition-all cursor-pointer"
                         title="Xoá quán"
                       >
                         <Trash2 className="w-5 h-5" />
@@ -1458,7 +1510,7 @@ export default function App() {
       </AnimatePresence>
 
       {/* FLOATING INTERACTIVE MASCOT WIDGET */}
-      <div className="fixed bottom-6 right-6 z-40 flex flex-col items-end pointer-events-auto">
+      <div className="fixed bottom-6 right-6 z-45 flex flex-col items-end pointer-events-auto">
         <AnimatePresence>
           {mascotBubble && (
             <motion.div
